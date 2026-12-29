@@ -1,0 +1,136 @@
+{
+ "piece_id": "demo",
+ "title": "演示用合成音（非真实唱段）",
+ "synthetic": true,
+ "banshi": "演示",
+ "bpm": 100,
+ "lines": [
+  {
+   "line_no": 1,
+   "part": "上句",
+   "chars": [
+    {
+     "text": "字1",
+     "notes": [
+      {
+       "midi": 62,
+       "start": 0.2,
+       "end": 0.8
+      }
+     ]
+    },
+    {
+     "text": "字2",
+     "notes": [
+      {
+       "midi": 65,
+       "start": 0.8,
+       "end": 1.4
+      }
+     ]
+    },
+    {
+     "text": "字3",
+     "notes": [
+      {
+       "midi": 67,
+       "start": 1.4,
+       "end": 2.0
+      },
+      {
+       "midi": 65,
+       "start": 2.0,
+       "end": 2.6
+      }
+     ]
+    },
+    {
+     "text": "字4",
+     "notes": [
+      {
+       "midi": 62,
+       "start": 2.6,
+       "end": 3.2
+      }
+     ]
+    },
+    {
+     "text": "字5",
+     "notes": [
+      {
+       "midi": 62,
+       "start": 3.2,
+       "end": 3.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line_no": 2,
+   "part": "下句",
+   "chars": [
+    {
+     "text": "字6",
+     "notes": [
+      {
+       "midi": 64,
+       "start": 4.4,
+       "end": 5.0
+      }
+     ]
+    },
+    {
+     "text": "字7",
+     "notes": [
+      {
+       "midi": 67,
+       "start": 5.0,
+       "end": 5.6
+      }
+     ]
+    },
+    {
+     "text": "字8",
+     "notes": [
+      {
+       "midi": 69,
+       "start": 5.6,
+       "end": 6.2
+      },
+      {
+       "midi": 67,
+       "start": 6.2,
+       "end": 6.8
+      }
+     ]
+    },
+    {
+     "text": "字9",
+     "notes": [
+      {
+       "midi": 65,
+       "start": 6.8,
+       "end": 7.4
+      }
+     ]
+    },
+    {
+     "text": "字10",
+     "notes": [
+      {
+       "midi": 62,
+       "start": 7.4,
+       "end": 8.0
+      },
+      {
+       "midi": 60,
+       "start": 8.0,
+       "end": 8.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

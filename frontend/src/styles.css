@@ -1,0 +1,29 @@
+:root{--ink:#1b2233;--paper:#f3f6f7;--indigo:#24456b;--red:#b8322a;--line:#cbd4dc;--mute:#58657a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,"PingFang SC",sans-serif;padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+header{background:var(--indigo);color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 12px}
+h1,.lyric{font-family:"Songti SC","Noto Serif SC",SimSun,serif}
+h1{margin:0;font-size:24px}header p{margin:0;font-size:13px}
+main{max-width:520px;margin:auto;padding:16px}
+nav{position:fixed;inset:auto 0 0;display:flex;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+button,select,input,.file{font:inherit;min-height:44px;max-width:100%;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);padding:6px 14px}
+nav button{flex:1;border:0;border-radius:0;font-size:20px;min-height:56px}
+nav button[aria-current=true]{color:var(--red);font-weight:700;box-shadow:inset 0 3px var(--red)}
+.primary{background:var(--indigo);color:#fff}
+button:disabled{opacity:.5}
+.row,.ask,.chips,.meta,.scores{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.meta{justify-content:space-between}.ask input{flex:1;min-width:0}.file input{display:none}
+.hint,small{color:var(--mute)}.bad{color:var(--red)}.pre{white-space:pre-wrap}
+.q{margin-left:20%;background:var(--indigo);color:#fff;padding:8px 12px;border-radius:12px 12px 2px 12px}
+.a{background:#fff;padding:8px 12px;border-left:3px solid var(--indigo)}
+article{border-bottom:1px solid var(--line);padding:8px 0}
+.lyric{font-size:28px;margin:6px 0}.lyric span{display:inline-block;margin-right:10px}.lyric .on{color:var(--red);transform:scale(1.2)}
+.steps li{margin-bottom:12px}.steps span{display:block;color:var(--mute);font-size:14px}
+audio,svg{width:100%}svg{background:#fff}
+.scores p{flex:1;text-align:center;margin:0}.scores b{display:block;font-size:40px;color:var(--indigo)}
+path{fill:none;stroke-width:2}path.ref{stroke:var(--indigo)}path.usr{stroke:var(--red)}
+.ref{color:var(--indigo)}.usr{color:var(--red)}.flag{fill:var(--red);opacity:.12}
+text{font-size:9px;text-anchor:middle}
+figure{margin:12px 0}figcaption span{margin-right:12px;font-size:13px}
+table{width:100%;border-collapse:collapse;text-align:center}td,th{border-bottom:1px solid var(--line);padding:4px}
+.link{border:0;background:none;text-decoration:underline;color:var(--mute);margin-top:24px}

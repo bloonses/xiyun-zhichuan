@@ -1,0 +1,11 @@
+faiss-cpu==1.16.1
+fastapi==0.169.1
+httpx==0.29.0
+librosa==0.11.0
+numpy==2.4.6
+pytest==9.2.0
+python-dotenv==1.2.5
+python-multipart==0.0.37
+scipy==1.17.1
+soundfile==0.14.0
+uvicorn==0.58.0

@@ -1,0 +1,22 @@
+services:
+  backend:
+    build: ./backend
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./data:/srv/data
+      - ./knowledge:/srv/knowledge:ro
+    restart: unless-stopped
+  frontend:
+    build: ./frontend
+    ports: ["80:80", "443:443"]
+    environment:
+      SITE_HOST: ${SITE_HOST:-localhost}
+      TLS: ${TLS:-internal}
+    volumes:
+      - caddy_data:/data
+    depends_on: [backend]
+    restart: unless-stopped
+volumes:
+  caddy_data:

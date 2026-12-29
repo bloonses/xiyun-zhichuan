@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+data/user/
+data/import/
+# 授权范唱默认不进仓库
+data/pieces/*
+!data/pieces/demo/
